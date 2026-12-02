@@ -36,6 +36,6 @@ Synthetic data (January–June 2026) generated with Python ([`scripts/generate_d
 SQL (DuckDB) · Python · Jupyter · Git
 
 ## About me
-I'm an industrial engineer with 5 years of experience working for U.S. companies, including almost 3 years in healthcare billing: claims, prior authorizations and business office work. Before that, I worked in cost and planning roles, where I learned how much good data matters. I'm now moving into data engineering, combining SQL and Python with real knowledge of how the revenue cycle works.
+I hold a bachelor's degree in Industrial Engineering and have 5 years of experience working for U.S. companies, including about 2 years in U.S. healthcare: billing, denials, prior authorizations and medical interpreting. I also worked in cost and planning roles, where I learned how much good data matters. I'm now moving into data engineering, combining SQL and Python with real knowledge of how the revenue cycle works.
 
 [LinkedIn](https://www.linkedin.com/in/josue-sucso-zavalaga/)
